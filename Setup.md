@@ -1,4 +1,3 @@
-# Setup
 ## Prerequisites
 - Python 3.6 or higher
 - pip
