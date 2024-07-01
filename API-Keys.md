@@ -1,5 +1,5 @@
-Obtain a YouTube API Key from Google Developer Console
-Obtain a Google API Key from Google Developer Console
+* Obtain a YouTube API Key from Google Developer Console
+* Obtain a Google API Key from Google Developer Console
 
 
 Add these keys in app.py:
